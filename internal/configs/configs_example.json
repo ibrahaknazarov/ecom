@@ -1,0 +1,20 @@
+{
+  "app_params": {
+    "gin_mode": "",
+    "port_run": "",
+    "server_url": "",
+    "server_name": "Ecomerce Service"
+  },
+  "postgres_params": {
+    "host": "",
+    "port": "",
+    "user": "",
+    "password": "",
+    "database": ""
+  },
+  "redis_params": {
+    "host": "",
+    "port": "",
+    "database": 0
+  }
+}
